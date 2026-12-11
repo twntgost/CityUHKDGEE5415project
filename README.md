@@ -12,7 +12,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1.10-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Compose](https://img.shields.io/badge/Jetpack%20Compose-BOM%202025.12.00-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.3.2-B8860B?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.3.3-B8860B?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-240%20passed-386641?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
@@ -303,7 +303,7 @@ Opening → DayEntry → Recruiting → SuccessReward（如需）
 │   └── tools/                    素材生成脚本（纹理 / 红笔圈 / 印章 / 音效）
 ├── docs/        项目书、技术文档、开发日志、每轮确认内容、代码库审查报告、设计提案
 ├── screenshots/ 8 张设备渲染截图
-└── 还债的人力资源官-v1.3.2.apk
+└── 还债的人力资源官-v1.3.3.apk
 ```
 
 ---
@@ -320,7 +320,7 @@ Opening → DayEntry → Recruiting → SuccessReward（如需）
 | 音效 | **53 条** WAV（16-bit / 22.05 kHz / 单声道） |
 | 字体 | **8 个字体家族 / 20 个 TTF**（约 6.4 MB） |
 | 内容包 | 中文 1.7 MB + 英文 1.9 MB + 竞猜 0.4 MB |
-| 安装包 | 约 **16 MB**（v1.3.2，正式签名） |
+| 安装包 | 约 **16.8 MB**（v1.3.3，正式签名） |
 
 **所有美术素材都是程序化生成的**（`tools/gen_*.py`）：牛皮纸、杜邦纸、颗粒、5 种手写红笔圈、做旧印章、以及全部音效。没有使用任何来源不明的外部素材，可在 `tools/` 里直接复现。
 
@@ -358,7 +358,7 @@ cd android
 
 仓库**不包含**签名密钥。请自己在 `android/keystore/` 放一个 keystore，并在 `app/build.gradle.kts` 的 `signingConfigs.release` 中配置路径与口令；未配置时只构建 debug 包。
 
-### 测试现状（v1.3.2 提交）
+### 测试现状（v1.3.3 提交）
 
 | 类别 | 数量 | 结果 |
 | --- | ---: | :---: |
